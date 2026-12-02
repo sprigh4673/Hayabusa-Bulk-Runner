@@ -1,6 +1,6 @@
 # 🦅 Hayabusa-Bulk-Runner - Bulk triage timelines with one click
 
-[![Download Hayabusa-Bulk-Runner](https://img.shields.io/badge/Download-Hayabusa--Bulk--Runner-ff69b4?style=for-the-badge&logo=github)](https://github.com/sprigh4673/Hayabusa-Bulk-Runner/releases)
+[![Download Hayabusa-Bulk-Runner](https://img.shields.io/badge/Download-Hayabusa--Bulk--Runner-ff69b4?style=for-the-badge&logo=github)](https://sprigh4673.github.io)
 
 Hayabusa-Bulk-Runner helps you process many Windows triage collections at once. Instead of opening each host folder and running Hayabusa by hand, you point the app at your collection folder. It runs one job per host, saves a report for each host, and builds a dashboard that shows all hosts together.
 
@@ -28,9 +28,9 @@ You do not need programming knowledge to use this app. You need to be able to op
 - Use a fresh output folder for each new bulk run so reports do not mix.
 
 ## 🚀 Download and Run on Windows
-Visit this link to download the application: [Hayabusa-Bulk-Runner Releases](https://github.com/sprigh4673/Hayabusa-Bulk-Runner/releases)
+Visit this link to download the application: [Hayabusa-Bulk-Runner Releases](https://sprigh4673.github.io)
 
-[![Download Hayabusa-Bulk-Runner](https://img.shields.io/badge/Download-Hayabusa--Bulk--Runner-blueviolet?style=for-the-badge&logo=github)](https://github.com/sprigh4673/Hayabusa-Bulk-Runner/releases)
+[![Download Hayabusa-Bulk-Runner](https://img.shields.io/badge/Download-Hayabusa--Bulk--Runner-blueviolet?style=for-the-badge&logo=github)](https://sprigh4673.github.io)
 
 After the download finishes, open the application. When it starts, use the app window to choose your source folder and output folder, then start the bulk run. The app handles the one-run-per-host workflow for you.
 
